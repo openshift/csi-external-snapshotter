@@ -81,3 +81,5 @@ replace github.com/kubernetes-csi/external-snapshotter/client/v8 => ./client
 replace google.golang.org/grpc => github.com/openshift-sustaining/grpc-go v1.75.1-sec.1
 
 replace golang.org/x/net => github.com/openshift-sustaining/net v0.43.0-sec.3
+
+replace github.com/klauspost/compress => github.com/openshift-sustaining/compress v1.18.4-sec.1
